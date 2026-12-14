@@ -1,7 +1,7 @@
 ## Hola, soy Jhonatan Ferrer
 
-:computer: **Desarrollador web backend**  
-:mortar_board:  **Ingeniero de sistemas** (casi graduado)  
+:computer: **Desarrollador de Software**  
+:mortar_board:  **Ingeniero de sistemas** 
 :nerd_face: **Fanático de los teclados custom y del Linux ricing** 
 
 ### Tecnologías que manejo:

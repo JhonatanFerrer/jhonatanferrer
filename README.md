@@ -18,10 +18,8 @@
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)][youtube]
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)][reddit]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)][tiktok] 
-
 
 [youtube]: https://www.youtube.com/@jhoalferco
 [reddit]: https://www.reddit.com/user/Jhoalferco/
 [linkedin]: https://www.linkedin.com/in/jhonatan-ferrer-604b22351/
-[tiktok]: https://www.tiktok.com/@jhoalferco
+
